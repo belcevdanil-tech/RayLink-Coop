@@ -6,6 +6,9 @@ build/
 *.db*
 .env
 
+engine/
+logic-md/
+
 # Private project notes, plans and prompts. Only reviewed public docs are tracked.
 /*.[mM][dD]
 /*.rst
