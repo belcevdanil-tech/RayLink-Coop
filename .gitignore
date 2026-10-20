@@ -8,6 +8,7 @@ build/
 
 engine/
 logic-md/
+engine-ci/
 
 # Private project notes, plans and prompts. Only reviewed public docs are tracked.
 /*.[mM][dD]
